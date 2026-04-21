@@ -138,7 +138,7 @@ export default function LoginPage() {
 
   function handleSSO() {
     setSsoLoading(true);
-    setTimeout(() => router.push("/"), 1400);
+    setTimeout(() => router.push("/"), 900);
   }
 
   return (
