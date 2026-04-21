@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Sidebar from "@/components/Sidebar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,10 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`} style={{ height: "100%" }}>
       <body style={{ display: "flex", height: "100vh", overflow: "hidden", background: "var(--bs-surface-container)", margin: 0, fontFamily: "var(--font-geist-sans), sans-serif" }}>
-        <Sidebar />
-        <main style={{ flex: 1, overflow: "auto", display: "flex", flexDirection: "column" }}>
-          {children}
-        </main>
+        {children}
       </body>
     </html>
   );
